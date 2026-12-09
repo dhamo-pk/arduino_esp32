@@ -15,7 +15,7 @@ import java.net.URL;
 
 public class BLEAutomation {
 
-    private static final String UDID = "7B0FA5D8-1926-4461-A313-243BCE78A6CE";
+    private static final String UDID = System.getenv().getOrDefault("IOS_UDID", "<simulator-udid>");
     private static final String DEVICE_NAME = "iPhone 14 Pro";
     private static final String PLATFORM_VERSION = "16.2";
     private AppiumDriver driver;

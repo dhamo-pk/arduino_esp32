@@ -18,7 +18,7 @@ public class Vanilla_ios {
 //        capabilities.setCapability("platformName", "iOS");
 //        capabilities.setCapability("automationName", "XCUITest");
 //        capabilities.setCapability("deviceName", "iPhone 13 Pro");
-//        capabilities.setCapability("udid", "00008110-0008099A1AFB801E");
+//        capabilities.setCapability("udid", System.getenv("IOS_UDID"));
 //        capabilities.setCapability("bundleId", "com.nordicsemi.mastercontrolpanel");
 //       // capabilities.setCapability("xcodeOrgId", "<YOUR_TEAM_ID>"); // your Apple Team ID
 //       // capabilities.setCapability("xcodeSigningId", "iPhone Developer");
