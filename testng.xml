@@ -3,7 +3,7 @@
 <suite name="AppiumSuite">
     <test name="AndroidAppTest">
         <classes>
-            <class name="dk.testhow.Vanilla_android" />
+            <class name="io.github.dhamopk.Vanilla_android" />
         </classes>
     </test>
 </suite>

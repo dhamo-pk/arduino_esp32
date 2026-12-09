@@ -1,4 +1,4 @@
-package dk.testhow;
+package io.github.dhamopk;
 
 import io.appium.java_client.ios.IOSDriver;
 import java.net.MalformedURLException;
